@@ -32,7 +32,7 @@ Columns of `suffixes.csv`:
 
 The other files count these entries. In `suffixes-by-year.csv`, `list_date` is the date of the list counted, and `registry_suffixes` and `private_suffixes` are its two sections. An entry written twice on an old list counts once. From 2026 on, the last list of a year is the last one our weekly job saw.
 
-To find the ending of a domain, take the longest entry that matches it; an exception beats a wildcard. If nothing matches, the ending is the last part. The [format page](https://github.com/publicsuffix/list/wiki/Format) has the full rules.
+To find the ending of a domain, take the longest entry that matches it; an exception beats a wildcard, and the ending is then the exception without its first part (`!www.ck` gives `ck`). If nothing matches, the ending is the last part. The [format page](https://github.com/publicsuffix/list/wiki/Format) has the full rules.
 
 ## Caveats
 
@@ -42,7 +42,7 @@ To find the ending of a domain, take the longest entry that matches it; an excep
 - **Entries are not companies.** One operator can have hundreds, and a wildcard counts as one.
 - **Do not use a saved copy to decide whether a domain is valid.** The list's maintainers [warn against it](https://publicsuffix.org/learn/), because endings come and go. Software should fetch the list itself from [publicsuffix.org](https://publicsuffix.org/list/), at most once a day.
 - **The two sections start in 2012.** Older lists did not separate them, so only the total is given for 2007 to 2011.
-- **Operators are named as the list names them.** A company with two headings counts as two, except Amazon, whose many services the list itself groups. A few headings that are or may be a person's name are left empty, and so are missing from the operator file.
+- **Operators are named as the list names them.** A company with two headings counts as two, except Amazon, whose many services the list itself groups. A heading that is or may be a person's name is left empty, and so is missing from the operator file; a new one waits there until someone has read it.
 - **Country names are ours.** The list gives only codes. .su is the code of the former Soviet Union.
 
 ## Source and licence

@@ -46,7 +46,7 @@ function strip(text) {
       const name = headingName(line);
       let end = i; while (lines[end]?.trim()) end++;
       const first = lines.slice(i, end).find((l) => !l.startsWith("//"))?.split(/\s/)[0] ?? "";
-      if (line.includes("@") || knownWithheld.has(first) || !(known.has(name) || COMPANY.test(name))) {
+      if (line.includes("@") || knownWithheld.has(first) || !(known.has(name) || COMPANY.test(name) || /^(AWS|Amazon) /.test(name))) {
         out.push("// (name withheld)");
         if (!knownWithheld.has(first)) unread.push(first);
       }
@@ -54,7 +54,9 @@ function strip(text) {
     }
     newBlock = false;
   });
-  if (unread.length) review.push(`new operator headings to read and add to scripts/operators-reviewed.json, by the first entry under each: ${unread.join(", ")}`);
+  // One to three a week is normal. They wait, withheld, until there are enough to be worth somebody's time (about once a month or two).
+  if (unread.length) console.log(`${unread.length} new headings withheld until read`);
+  if (unread.length >= 15) review.push(`new operator headings to read and add to scripts/operators-reviewed.json, by the first entry under each: ${unread.join(", ")}`);
   const body = out.join("\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
   if (body.includes("@")) fail("an email address would have been saved");
   return "// Changed by DataHub: comments that name people, and most other comments, are left out. Every entry is unchanged.\n" + body;
