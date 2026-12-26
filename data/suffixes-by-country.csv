@@ -1,0 +1,248 @@
+rank,country,suffixes,top_level_domains
+1,Japan,1791,jp
+2,Norway,758,no
+3,Italy,408,it
+4,United States,224,us
+5,Poland,209,pl
+6,Brazil,175,br
+7,Vietnam,83,vn
+8,Ukraine,81,ua|укр
+9,India,63,in|ಭಾರತ|ଭାରତ|ভাৰত|भारतम्|भारोत|ڀارت|ഭാരതം|भारत|بارت|بھارت|భారత్|ભારત|ਭਾਰਤ|ভারত|இந்தியா
+10,Ecuador,52,ec
+11,China,47,cn|中国|中國
+12,Bolivia,43,bo
+13,Sweden,40,se
+14,Bulgaria,38,bg|бг
+15,South Korea,35,kr|한국
+16,Australia,32,au
+17,Hungary,32,hu
+18,Hong Kong,29,hk|香港
+19,Türkiye,24,tr
+20,Venezuela,23,ve
+21,Benin,21,bj
+22,Comoros,18,km
+23,Haiti,18,ht
+24,Pakistan,18,pk|پاکستان|پاكستان
+25,South Africa,18,za
+26,Sri Lanka,18,lk|ලංකා|இலங்கை
+27,New Zealand,17,nz
+28,Argentina,16,ar
+29,Bangladesh,16,bd|বাংলা
+30,Canada,16,ca
+31,Egypt,16,eg|مصر
+32,Indonesia,16,id
+33,Jordan,16,jo|الاردن
+34,Maldives,15,mv
+35,Nicaragua,15,ni
+36,Tajikistan,15,tj
+37,Thailand,15,th|ไทย
+38,Tunisia,15,tn|تونس
+39,Azerbaijan,14,az
+40,Côte d'Ivoire,14,ci
+41,Israel,14,il|ישראל
+42,Mali,14,ml
+43,Puerto Rico,14,pr
+44,Serbia,14,rs|срб
+45,Taiwan,14,tw|台灣|台湾|臺灣
+46,Cyprus,13,cy
+47,Fiji,13,fj
+48,Georgia,13,ge|გე
+49,Saudi Arabia,13,sa|السعودية|السعودیة|السعودیۃ|السعوديه
+50,Tanzania,13,tz
+51,Uganda,13,ug
+52,United Kingdom,13,gb|uk
+53,Algeria,12,dz|الجزائر
+54,Iran,12,ir|ایران|ايران
+55,Panama,12,pa
+56,Romania,12,ro
+57,São Tomé and Príncipe,12,st
+58,Trinidad and Tobago,12,tt
+59,Zambia,12,zm
+60,Barbados,11,bb
+61,Dominican Republic,11,do
+62,Estonia,11,ee
+63,France,11,fr
+64,Malawi,11,mw
+65,Nigeria,11,ng
+66,Norfolk Island,11,nf
+67,Oman,11,om|عمان
+68,Angola,10,ao
+69,Isle of Man,10,im
+70,Kenya,10,ke
+71,Laos,10,la|ລາວ
+72,Latvia,10,lv
+73,Lesotho,10,ls
+74,Libya,10,ly
+75,Malaysia,10,my|مليسيا
+76,Qatar,10,qa|قطر
+77,South Sudan,10,ss
+78,Sudan,10,sd|سودان
+79,Botswana,9,bw
+80,British Indian Ocean Territory,9,io
+81,Cape Verde,9,cv
+82,Ethiopia,9,et
+83,Guam,9,gu
+84,Madagascar,9,mg
+85,Montenegro,9,me
+86,Mozambique,9,mz
+87,North Macedonia,9,mk|мкд
+88,Palestine,9,ps|فلسطين
+89,Philippines,9,ph
+90,Portugal,9,pt
+91,Syria,9,sy|سورية|سوريا
+92,Turkmenistan,9,tm
+93,United Arab Emirates,9,ae|امارات
+94,Colombia,8,co
+95,Costa Rica,8,cr
+96,Cuba,8,cu
+97,Ghana,8,gh
+98,Guatemala,8,gt
+99,Iraq,8,iq|عراق
+100,Kazakhstan,8,kz|қаз
+101,Kiribati,8,ki
+102,Kuwait,8,kw
+103,Macao,8,mo|澳門|澳门
+104,Mauritius,8,mu
+105,Morocco,8,ma|المغرب
+106,Nauru,8,nr
+107,Paraguay,8,py
+108,Peru,8,pe
+109,Rwanda,8,rw
+110,Singapore,8,sg|新加坡|சிங்கப்பூர்
+111,Yemen,8,اليمن|ye
+112,Albania,7,al
+113,Armenia,7,am|հայ
+114,Ascension Island,7,ac
+115,Bahrain,7,bh|البحرين
+116,Belize,7,bz
+117,Bosnia and Herzegovina,7,ba
+118,Dominica,7,dm
+119,Gibraltar,7,gi
+120,Greece,7,gr|ελ
+121,Guadeloupe,7,gp
+122,Guinea,7,gn
+123,Guyana,7,gy
+124,Honduras,7,hn
+125,Kyrgyzstan,7,kg
+126,Namibia,7,na
+127,North Korea,7,kp
+128,Saint Lucia,7,lc
+129,Saint Vincent and Grenadines,7,vc
+130,Senegal,7,sn
+131,Somalia,7,so
+132,Tonga,7,to
+133,Uruguay,7,uy
+134,Afghanistan,6,af
+135,Antigua and Barbuda,6,ag
+136,Austria,6,at
+137,Bahamas,6,bs
+138,Belarus,6,by|бел
+139,Bermuda,6,bm
+140,Bhutan,6,bt
+141,Brunei,6,bn
+142,Burundi,6,bi
+143,Cambodia,6,kh
+144,El Salvador,6,sv
+145,Greenland,6,gl
+146,Lebanon,6,lb
+147,Liberia,6,lr
+148,Mexico,6,mx
+149,Montserrat,6,ms
+150,Pitcairn Islands,6,pn
+151,Saint Helena,6,sh
+152,Samoa,6,ws
+153,Seychelles,6,sc
+154,Sierra Leone,6,sl
+155,Solomon Islands,6,sb
+156,Spain,6,es
+157,U.S. Virgin Islands,6,vi
+158,Zimbabwe,6,zw
+159,Anguilla,5,ai
+160,Cameroon,5,cm
+161,Cayman Islands,5,ky
+162,Chile,5,cl
+163,Croatia,5,hr
+164,Curaçao,5,cw
+165,Malta,5,mt
+166,Micronesia,5,fm
+167,Mongolia,5,mn|мон
+168,Saint Kitts and Nevis,5,kn
+169,Uzbekistan,5,uz
+170,Vanuatu,5,vu
+171,Eswatini,4,sz
+172,French Polynesia,4,pf
+173,Guernsey,4,gg
+174,Jersey,4,je
+175,European Union,3,eu|ею|ευ
+176,Grenada,3,gd
+177,Mauritania,3,mr|موريتانيا
+178,Monaco,3,mc
+179,New Caledonia,3,nc
+180,Réunion,3,re
+181,American Samoa,2,as
+182,Aruba,2,aw
+183,Belgium,2,be
+184,British Virgin Islands,2,vg
+185,Burkina Faso,2,bf
+186,Christmas Island,2,cx
+187,Cook Islands,2,ck
+188,Czechia,2,cz
+189,DR Congo,2,cd
+190,Finland,2,fi
+191,Ireland,2,ie
+192,Lithuania,2,lt
+193,Palau,2,pw
+194,Russia,2,ru|рф
+195,Sint Maarten,2,sx
+196,Slovakia,2,sk
+197,Timor-Leste,2,tl
+198,Andorra,1,ad
+199,Antarctica,1,aq
+200,Bouvet Island,1,bv
+201,Central African Republic,1,cf
+202,Chad,1,td
+203,Cocos (Keeling) Islands,1,cc
+204,Congo,1,cg
+205,Denmark,1,dk
+206,Djibouti,1,dj
+207,Equatorial Guinea,1,gq
+208,Eritrea,1,er
+209,Falkland Islands,1,fk
+210,Faroe Islands,1,fo
+211,French Guiana,1,gf
+212,French Southern Territories,1,tf
+213,Gabon,1,ga
+214,Gambia,1,gm
+215,Germany,1,de
+216,Guinea-Bissau,1,gw
+217,Heard and McDonald Islands,1,hm
+218,Iceland,1,is
+219,Jamaica,1,jm
+220,Liechtenstein,1,li
+221,Luxembourg,1,lu
+222,Marshall Islands,1,mh
+223,Martinique,1,mq
+224,Mayotte,1,yt
+225,Moldova,1,md
+226,Myanmar,1,mm
+227,Nepal,1,np
+228,Netherlands,1,nl
+229,Niger,1,ne
+230,Niue,1,nu
+231,Northern Mariana Islands,1,mp
+232,Papua New Guinea,1,pg
+233,Saint Pierre and Miquelon,1,pm
+234,San Marino,1,sm
+235,Slovenia,1,si
+236,South Georgia and South Sandwich Islands,1,gs
+237,Soviet Union (former),1,su
+238,Suriname,1,sr
+239,Svalbard and Jan Mayen,1,sj
+240,Switzerland,1,ch
+241,Togo,1,tg
+242,Tokelau,1,tk
+243,Turks and Caicos Islands,1,tc
+244,Tuvalu,1,tv
+245,Vatican City,1,va
+246,Wallis and Futuna,1,wf
+247,Åland Islands,1,ax

@@ -1,0 +1,744 @@
+rank,operator,suffixes
+1,Amazon,899
+2,DynDNS.com,279
+3,"GMO Pepabo, Inc.",107
+4,Microsoft Corporation,105
+5,No-IP.com,85
+6,FAITID,72
+7,"Jelastic, Inc.",64
+8,EU.org,53
+9,Scaleway,52
+10,SAKURA Internet Inc.,47
+11,NAVER Cloud,39
+12,Lukanet Ltd,30
+13,Dynu.com,28
+14,Interlegis,27
+15,Cloud DNS Ltd,26
+16,Northwest Nexus dba NuOz,25
+17,"Salesforce.com, Inc.",25
+18,"Google, Inc.",21
+19,CentralNic,20
+20,One.com,20
+21,Spreadshop (sprd.net AG),19
+22,TrafficPlex GmbH,19
+23,"Synology, Inc.",16
+24,Akamai,15
+25,Apple,15
+26,Future Versatile Group.,15
+27,Now-DNS,15
+28,dnsHome,14
+29,ngrok,14
+30,HOSTBIP REGISTRY,13
+31,Mythic Beasts,13
+32,"Cloudflare, Inc.",12
+33,Fastly Inc.,12
+34,Framer,12
+35,Canva Pty Ltd,11
+36,Convex,11
+37,Thingdust AG,11
+38,"BASE, Inc.",10
+39,Individual Network Berlin e.V.,10
+40,Rusnames Limited,10
+41,Securepoint GmbH,10
+42,Smallregistry by Promopixel SARL,10
+43,stereosense GmbH,10
+44,Adobe,9
+45,COSIMO GmbH,9
+46,GDS,9
+47,K2 Cloud,9
+48,Repl.it,9
+49,ddnss.de,9
+50,Dfinity Foundation,8
+51,Evennode,8
+52,Futureweb GmbH,8
+53,IServ GmbH,8
+54,Atlassian,7
+55,CDN77.com,7
+56,DNSHE,7
+57,IONOS SE,7
+58,Lifetime Hosting,7
+59,Oracle Dyn,7
+60,Platform.sh,7
+61,"Vercel, Inc",7
+62,"WebPros International, LLC",7
+63,"Wix.com, Inc.",7
+64,dhosting.pl Sp. z o.o.,7
+65,.pl domains (grandfathered),6
+66,Brave,6
+67,Clerk,6
+68,"Datto, Inc.",6
+69,Developed Methods LLC,6
+70,Encoretivity AB,6
+71,Freebox,6
+72,"Hatena Co., Ltd.",6
+73,Inventor Services,6
+74,Ipso Machina,6
+75,Lodz University of Technology LODMAN regional domains,6
+76,LubMAN UMCS Sp. z o.o,6
+77,Mittwald CM Service GmbH & Co. KG,6
+78,PROJECT ELIV,6
+79,WoltLab GmbH,6
+80,bplaced,6
+81,dynv6,6
+82,Carrd,5
+83,CloudAccess.net,5
+84,Combell.com,5
+85,Coordination Center for TLD RU and XN--P1AI,5
+86,Dansk.net,5
+87,FASTVPS EESTI OU,5
+88,Fedora,5
+89,"Incsub, LLC",5
+90,Jino,5
+91,Jotelulu S.L.,5
+92,"LangChain, Inc.",5
+93,"Laravel Holdings, Inc.",5
+94,Log'in Line,5
+95,Lovable,5
+96,Northflank Ltd.,5
+97,Open Domains,5
+98,OpenHost,5
+99,PrimeLink Limited,5
+100,STACKIT GmbH & Co. KG,5
+101,Supabase,5
+102,TASK geographical domains,5
+103,UNIVERSAL DOMAIN REGISTRY,5
+104,cloudscale.ch AG,5
+105,eDirect Corp.,5
+106,sourceWAY GmbH,5
+107,Alibaba,4
+108,Amba,4
+109,Association potager.org,4
+110,Clever Cloud,4
+111,"Databricks, Inc.",4
+112,Deno Land Inc,4
+113,DigitalPlat,4
+114,Expo,4
+115,Figma,4
+116,FreeDns,4
+117,"GitHub, Inc.",4
+118,Hibernating Rhinos,4
+119,Keenetic,4
+120,Linode,4
+121,MathWorks,4
+122,McHost,4
+123,"MetaCentrum, CESNET z.s.p.o.",4
+124,MikroTik,4
+125,"Postman, Inc",4
+126,QNAP System Inc,4
+127,Show Corporation,4
+128,Snowflake Inc,4
+129,SpaceXSI,4
+130,StackBlitz,4
+131,Strategic System Consulting (eApps Hosting),4
+132,TransIP,4
+133,UDR Limited,4
+134,WeWeb,4
+135,Wikimedia Foundation,4
+136,Yandex.Cloud LLC,4
+137,addr.tools,4
+138,1GB LLC,3
+139,ASEINet,3
+140,Anthropic,3
+141,Appwrite,3
+142,Brendly,3
+143,"Civilized Discourse Construction Kit, Inc.",3
+144,Code For Host Inc Ltd,3
+145,DeployAgent,3
+146,Emergent,3
+147,FearWorks Media Ltd.,3
+148,"Gentlent, Inc.",3
+149,GoDaddy Registry,3
+150,Hercules,3
+151,HiDNS,3
+152,Homebase,3
+153,IPFS Project,3
+154,IPv64.net,3
+155,LCube - Professional hosting e.K.,3
+156,Leadpages,3
+157,Lug.org.uk,3
+158,MSK-IX,3
+159,"Meta Platforms, Inc.",3
+160,Mocha,3
+161,Modelence,3
+162,PublicFreeSuffix,3
+163,Puter,3
+164,Rad Web Hosting,3
+165,"Rancher Labs, Inc",3
+166,Reliant Labs,3
+167,Ruhr University Bochum,3
+168,Scottish Government,3
+169,Service Online LLC,3
+170,"Shanghai Oray Information Technology Co., Ltd.",3
+171,Streak,3
+172,Tabit Technologies Ltd.,3
+173,Telebit,3
+174,Tlon.io,3
+175,Vesence AB,3
+176,WebHotelier Technologies Ltd,3
+177,Woods Valldata,3
+178,XS4ALL Internet bv,3
+179,Yave networks,3
+180,Yunohost,3
+181,Zerops,3
+182,Zitcom A/S,3
+183,dotScot Domains,3
+184,xPort,3
+185,.KRD,2
+186,A2 Hosting,2
+187,AVM,2
+188,AW AdvisorWebsites.com Software Inc,2
+189,Adobe Developer Platform,2
+190,Aiven,2
+191,Alces Software Ltd,2
+192,Appspace,2
+193,Automattic Inc.,2
+194,BRS Media,2
+195,Beget LLC,2
+196,"Blacktops, Inc.",2
+197,Bubble,2
+198,Cloud66,2
+199,CoDNS B.V.,2
+200,CodePen,2
+201,CodeSandbox B.V.,2
+202,Crescendo Lab,2
+203,"Dark, Inc.",2
+204,"DataDetect, LLC.",2
+205,Definima,2
+206,Deuxfleurs,2
+207,Discord Inc,2
+208,DotArai,2
+209,Draftbit,2
+210,EFM Networks (ipTIME),2
+211,Easypanel,2
+212,Elementor,2
+213,Enalean SAS,2
+214,Evervault,2
+215,"Fancy Bits, LLC",2
+216,FuseBase,2
+217,Gadget Software Inc.,2
+218,Gcore,2
+219,Gehirn Inc.,2
+220,Globe Hosting SRL,2
+221,GünstigBestellen,2
+222,Hasura,2
+223,Heilbronn University of Applied Sciences - Faculty Informatics (GitLab Pages),2
+224,Helio Networks,2
+225,Here Enterprise Inc.,2
+226,Heroku,2
+227,Heyflow,2
+228,Hostney,2
+229,Hugging Face,2
+230,Ici la Lune,2
+231,JouwWeb B.V.,2
+232,KaasHosting,2
+233,Katholieke Universiteit Leuven,2
+234,"Kilo Code, Inc.",2
+235,KingHost,2
+236,Krellian Ltd.,2
+237,"Last Mile Labs, Inc",2
+238,"Layerbase, LLC",2
+239,Liara,2
+240,Listen53,2
+241,Localtonet,2
+242,Louped,2
+243,Luyani Inc.,2
+244,Magic Patterns,2
+245,MailerLite,2
+246,Mediatech,2
+247,"MedusaJS, Inc",2
+248,Memset hosting,2
+249,MetaGPT LLC,2
+250,Meteor Development Group,2
+251,"Million Software, Inc",2
+252,"Miren, Inc.",2
+253,Mistral AI,2
+254,Net at Work Gmbh,2
+255,Nimbus Hosting Ltd.,2
+256,Noop,2
+257,OVHcloud,2
+258,"Observable, Inc.",2
+259,"Omnibond Systems, LLC.",2
+260,OpenAI,2
+261,Osbil Technology Ltd.,2
+262,Oursky Limited,2
+263,OwnProvider GmbH,2
+264,"Pantheon Systems, Inc.",2
+265,Phron,2
+266,Ping Identity,2
+267,PublicZone,2
+268,Publication Presse Communication SARL,2
+269,PythonAnywhere LLP,2
+270,QCX,2
+271,Qualy,2
+272,QuantiCX,2
+273,Qutheory LLC,2
+274,ROBOT PAYMENT INC.,2
+275,Rackmaze LLC,2
+276,Radix FZC,2
+277,Raidboxes GmbH,2
+278,"Read The Docs, Inc",2
+279,Redpanda Data,2
+280,Render,2
+281,Resin.io,2
+282,Roar Domains LLC,2
+283,Rocket,2
+284,Runable,2
+285,SBE network solutions GmbH,2
+286,Sanity Inc.,2
+287,Softr,2
+288,SourceLair PC,2
+289,Stackryze,2
+290,Staclar,2
+291,Storacha Network,2
+292,Strapi,2
+293,Student-Run Computing Facility,2
+294,Tailor Inc.,2
+295,Tailscale Inc.,2
+296,Teckids e.V.,2
+297,"Tigris Data, Inc.",2
+298,"Tor Project, Inc.",2
+299,TransFur.io,2
+300,United Gameserver GmbH,2
+301,Unrent,2
+302,"Val Town, Inc",2
+303,WENTIAN,2
+304,WISP,2
+305,WP Engine,2
+306,Wasmer,2
+307,"Webflow, Inc.",2
+308,Windsurf,2
+309,WirelessCar,2
+310,Wordsmith AI,2
+311,XVer Cloud,2
+312,XenonCloud GbR,2
+313,ZaNiC,2
+314,cyon GmbH,2
+315,dy.fi,2
+316,fly.io,2
+317,iliad italia,2
+318,linkyard ldt,2
+319,nsupdate.info,2
+320,shopware AG,2
+321,"tawk.to, Inc",2
+322,team.blue,2
+323,urown.net,2
+324,vivenu GmbH,2
+325,xclade Inc.,2
+326,1SOL GLOBAL,1
+327,611 blockchain domain name system,1
+328,ASUSTOR Inc.,1
+329,AZ.pl sp. z.o.o,1
+330,Abasthan,1
+331,ActiveTrail,1
+332,Adri AI,1
+333,Africa.com Web Solutions Ltd,1
+334,Agent37,1
+335,AgentbaseAI Inc.,1
+336,Agile Developer,1
+337,Agnat sp. z o.o.,1
+338,AiWebInfra,1
+339,Akuru Pty Ltd,1
+340,Altervista,1
+341,Amaze Software,1
+342,Amp,1
+343,Amp Frontier Corporation,1
+344,Anomaly,1
+345,Antagonist B.V.,1
+346,Apigee,1
+347,Apis Networks,1
+348,"AppDirect, Inc.",1
+349,Apphud,1
+350,Appudo UG (haftungsbeschränkt),1
+351,Aptible,1
+352,Aquapal,1
+353,Artifen,1
+354,ArvanCloud EdgeCompute,1
+355,"Asociación Amigos de la Informática ""Euskalamiga""",1
+356,Aspire Themes,1
+357,Avatar 8 LLC,1
+358,Awen,1
+359,Balena,1
+360,BeagleBoard.org Foundation,1
+361,Bear Blog,1
+362,Bearly,1
+363,Besties,1
+364,BigScoots,1
+365,BinaryLane,1
+366,Bitbucket,1
+367,"Bitgate, Inc.",1
+368,"Blackbaud, Inc.",1
+369,Blatech,1
+370,BlitzWorks,1
+371,"Block, Inc.",1
+372,"Blue Bite, LLC",1
+373,Bonto,1
+374,Boomla,1
+375,Boutir,1
+376,Boxfuse,1
+377,Brainerce,1
+378,BrowserSafetyMark,1
+379,Butterfly Effect Pte. Ltd.,1
+380,CDDO,1
+381,CNPY,1
+382,CTFd,1
+383,Caf.js Labs LLC,1
+384,Ceero ApS,1
+385,Cityhost LLC,1
+386,ClickRising,1
+387,"Cloudbees, Inc.",1
+388,"Cloudera, Inc.",1
+389,Cloudzyro Ltd,1
+390,Clovyr,1
+391,Clusterz,1
+392,Co & Co,1
+393,Codara Solutions SL,1
+394,Codeberg e. V.,1
+395,Codicon,1
+396,"Cognition AI, Inc.",1
+397,Contentful GmbH,1
+398,Converge AI Pte. Ltd.,1
+399,"CoreSpeed, Inc.",1
+400,Cosmic Rocks Ltd.,1
+401,Craft Docs Ltd,1
+402,"Craynic, s.r.o.",1
+403,Curia,1
+404,Cutvey LLC,1
+405,DNS Africa Ltd,1
+406,"Datawire, Inc",1
+407,Debian,1
+408,DeepDynamic Inc,1
+409,DigiBuffer Private Limited,1
+410,DigitalOcean App Platform,1
+411,DigitalOcean Spaces,1
+412,Docs Flowy,1
+413,DrayTek Corp.,1
+414,DreamCommerce,1
+415,DreamHost,1
+416,"Dreamyoungs, Inc.",1
+417,DuckDNS,1
+418,E4YOU spol. s.r.o.,1
+419,Earthmover,1
+420,EasyWP,1
+421,Ee.cd,1
+422,Electromagnetic Field,1
+423,"Elefunc, Inc.",1
+424,Elfsight,1
+425,Entry,1
+426,Eurobyte,1
+427,Exe,1
+428,FH Muenster,1
+429,Faable,1
+430,Fastmail,1
+431,Fermax,1
+432,Ferrite,1
+433,Filegear Inc.,1
+434,Files.com,1
+435,"Firebase, Inc.",1
+436,FlashDrive,1
+437,Fleek Labs Inc,1
+438,FlutterFlow,1
+439,Foundable,1
+440,"FoundryLabs, Inc",1
+441,FreeTZ,1
+442,Fresha,1
+443,Frusky MEDIA&PR,1
+444,FunkFeuer - Verein zur Förderung freier Netze,1
+445,"GNTC, Inc.",1
+446,GOV.UK Pay,1
+447,GV.UY,1
+448,GignoSystemJapan,1
+449,Ginta,1
+450,GitBook Inc.,1
+451,"GitLab, Inc.",1
+452,Gitmoap,1
+453,Gitplac.si,1
+454,Glide,1
+455,Global NOG Alliance,1
+456,GoIP DNS Services,1
+457,Goupile,1
+458,Government of Germany,1
+459,Government of the Netherlands,1
+460,Grafana Labs,1
+461,GrayJay Web Solutions Inc.,1
+462,Grebedoc,1
+463,Greybull,1
+464,HOOC AG,1
+465,Hackclub Nest,1
+466,Hashbang,1
+467,HeiyuSpace,1
+468,Hepforge,1
+469,Homemade,1
+470,Hoplix,1
+471,Hostilo,1
+472,Hostinger,1
+473,HostyHosting,1
+474,Hypernode B.V.,1
+475,"I-O DATA DEVICE, INC.",1
+476,"IPiFony Systems, Inc.",1
+477,IQHost / IQ Group,1
+478,Inferno Communications,1
+479,Infusion,1
+480,Intent,1
+481,"Internet-Pro, LLP",1
+482,Ispmanager,1
+483,JS.ORG,1
+484,KV GmbH,1
+485,Kapsi,1
+486,Kargocommerce S.A.S.,1
+487,KataBump,1
+488,Keg Cloud,1
+489,Kevin Service,1
+490,Keyweb AG,1
+491,Kleap Technologies SA,1
+492,Kliv,1
+493,"KoobinEvent, SL",1
+494,Lambforge,1
+495,Lancert,1
+496,Libre IT Ltd,1
+497,Lightning AI,1
+498,Linkyhost,1
+499,LiquidNet Ltd,1
+500,Localcert,1
+501,Loop32,1
+502,Lumi,1
+503,Lutra,1
+504,MAJORISO Inc.,1
+505,MEDO,1
+506,MKM,1
+507,MODX Systems LLC,1
+508,Magento Commerce,1
+509,Magic Pages,1
+510,Mail.Ru Group,1
+511,May First - People Link,1
+512,Maze,1
+513,Medicom Health,1
+514,Messerli Informatik AG,1
+515,Meticulous,1
+516,Michau Enterprises Limited,1
+517,Miovision,1
+518,Mozilla Foundation,1
+519,MyOwn srl,1
+520,Mydoo,1
+521,Mythex,1
+522,NAKN Internet,1
+523,"NFSN, Inc.",1
+524,NFT.Storage,1
+525,NGO.US Registry,1
+526,Nabu Casa,1
+527,Needle Tools GmbH,1
+528,Neo,1
+529,Neolo,1
+530,Net libre,1
+531,Netlify,1
+532,Neustar Inc.,1
+533,Nicolaus Copernicus University in Torun - MSK TORMAN,1
+534,Ninjaneer Media,1
+535,Nippy,1
+536,NodeArt,1
+537,Noticeable,1
+538,"Notion Labs, Inc",1
+539,O3O.Foundation,1
+540,OMG.LOL,1
+541,ONID,1
+542,OX,1
+543,OmniWe Limited,1
+544,One9x,1
+545,Open Social,1
+546,OpenCraft GmbH,1
+547,OpenResearch GmbH,1
+548,"Opera Software, A.S.A.",1
+549,Orange,1
+550,OutSystems,1
+551,OwO,1
+552,OxyPages,1
+553,PDAT s.r.o.,1
+554,PSL Sandbox,1
+555,PT Ekossistim Indo Digital,1
+556,Page Lemon,1
+557,Pagefog,1
+558,Path Systems,1
+559,"Paywhirl, Inc",1
+560,Peplink | Pepwave,1
+561,Perplexity AI,1
+562,Plain,1
+563,Planet-Work,1
+564,Playcode,1
+565,Pley AB,1
+566,Plurabase,1
+567,Poehali,1
+568,Popcan,1
+569,Porter,1
+570,Positive Codes Technology Company,1
+571,"PrairieLearn, Inc.",1
+572,PreviewShip,1
+573,Pymaia,1
+574,QA2,1
+575,"QOTO, Org.",1
+576,Qualifio,1
+577,Quality Unit,1
+578,QuickBackend,1
+579,Quip,1
+580,Railway Corporation,1
+581,RavPage,1
+582,"ReadWriteExecute, Inc",1
+583,"Red Hat, Inc. OpenShift",1
+584,Redgate Software,1
+585,Redo,1
+586,Relume,1
+587,Retool,1
+588,Rigaway,1
+589,Riseup Networks,1
+590,Rochester Institute of Technology,1
+591,Rocky Enterprise Software Foundation,1
+592,Russian Academy of Sciences,1
+593,Sail Research Co.,1
+594,Sakura Frp,1
+595,Sandbox.sh,1
+596,"Sandstorm Development Group, Inc.",1
+597,"Sav.com, LLC",1
+598,Scrypted,1
+599,Seidat,1
+600,Sellfy,1
+601,Sendmsg,1
+602,Senseering GmbH,1
+603,Servebolt AS,1
+604,Shanghai Accounting Society,1
+605,Sheezy.Art,1
+606,ShipStatic,1
+607,Shipo,1
+608,Shopblocks,1
+609,Shopify,1
+610,Shopit,1
+611,Siemens Mobility GmbH,1
+612,Simular,1
+613,Siteleaf,1
+614,SkyScribe,1
+615,Sliplane GmbH,1
+616,Small Technology Foundation,1
+617,Smoove.io,1
+618,Snowplow Analytics,1
+619,Solana Name Service,1
+620,Solid Labs,1
+621,Sony Interactive Entertainment LLC,1
+622,SourceHut,1
+623,SpaceApp,1
+624,Spawnbase,1
+625,SpeedPartner GmbH,1
+626,Spheron,1
+627,Stackhero,1
+628,Stacks,1
+629,Static.run,1
+630,StatikCMS,1
+631,Storebase,1
+632,Strawberry Browser Inc.,1
+633,Studenten Net Twente,1
+634,Sub 6 Limited,1
+635,Suddn,1
+636,Surge,1
+637,Syncloud,1
+638,TAIFUN Software AG,1
+639,Tave Creative Corp,1
+640,Tche.br,1
+641,Teleport,1
+642,TerraMaster,1
+643,"Terramind.com, Inc.",1
+644,ThreadedStack,1
+645,TownNews.com,1
+646,Triton Data Center project,1
+647,Tuna,1
+648,Tunnelmole,1
+649,TuxFamily,1
+650,Typedream,1
+651,Typeform,1
+652,UK Intis Telecom LTD,1
+653,US REGISTRY LLC,1
+654,Uberspace,1
+655,Umso Software Inc.,1
+656,Unbound,1
+657,Uncloud,1
+658,"Unison Computing, PBC",1
+659,United States Writing Corporation,1
+660,University of Banja Luka,1
+661,University of Bielsko-Biala regional domain,1
+662,V.UA Domain Registry,1
+663,Vekrun,1
+664,VeryPositive SIA,1
+665,VibeKit,1
+666,Virtual-Info,1
+667,VisorDeploy,1
+668,VistaBlog,1
+669,"Viva Republica, Inc.",1
+670,Voati,1
+671,Voorloper.com,1
+672,Vultr Objects,1
+673,WIARD Enterprises,1
+674,Walrus,1
+675,WebHare bv,1
+676,WebWaddle Ltd,1
+677,"Western Digital Technologies, Inc",1
+678,Whatbox Inc.,1
+679,"Wirechunk, Inc.",1
+680,Wizard Zines,1
+681,Wolkie,1
+682,YesCourse Pty Ltd,1
+683,Yola,1
+684,Yumankind OÜ,1
+685,Yunamo,1
+686,ZAP-Hosting GmbH & Co. KG,1
+687,ZZ.NIC,1
+688,ZZO,1
+689,Zeabur,1
+690,Zerexa domains,1
+691,Zine EOOD,1
+692,Zite,1
+693,Zone.ID,1
+694,ZoneABC,1
+695,abyme,1
+696,agental,1
+697,alboto.ca,1
+698,all-inkl.com,1
+699,alwaysdata,1
+700,amp.pr,1
+701,applippli Inc,1
+702,b-data GmbH,1
+703,bwCloud-OS,1
+704,co.ca,1
+705,"co.com Registry, LLC",1
+706,cyber_Folks S.A.,1
+707,dappnode.io,1
+708,ddns.ge,1
+709,deSEC,1
+710,dyn.ninja,1
+711,encoway GmbH,1
+712,fachschaften.org,1
+713,flypod,1
+714,freedesktop.org,1
+715,freemyip.com,1
+716,here.now,1
+717,home.pl S.A.,1
+718,i-registry s.r.o.,1
+719,iDOT Services Limited,1
+720,iki.fi,1
+721,info.cx,1
+722,intermetrics GmbH,1
+723,iopsys software solutions AB,1
+724,ir.md,1
+725,is-a-good.dev,1
+726,libp2p project,1
+727,liveme,1
+728,localhost.cc,1
+729,meetsurge (Optimize Media LLC),1
+730,minion.systems,1
+731,nanou,1
+732,omg.dev,1
+733,oy.lc,1
+734,prequalifyme.today,1
+735,prgmr.com,1
+736,priv.at,1
+737,project-study,1
+738,pubtls.org,1
+739,schokokeks.org GbR,1
+740,statichost.eu,1
+741,ticket i/O GmbH,1
+742,uk.app,1
+743,xTool,1

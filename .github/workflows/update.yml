@@ -1,0 +1,56 @@
+# Refresh workflow for a living dataset (Core dataset standard, rules 7 and 15).
+# Template: https://github.com/datasets/datapressr/blob/main/templates/commons-dataset/.github/workflows/update.yml
+# Fill in the build step; keep the gate between the build and the commit. The
+# gate (datasets/datapressr scripts/data-gate.mjs) fails the job, so nothing is
+# committed, when the new data is missing, empty, an error page, shrunk below
+# 80% of what is published, or has a different header. On green it commits to
+# main: no review branch and no approval. When the data changed it also opens
+# one issue, but here only if the build says the wording needs a person (it writes the numbers itself). A frozen
+# dataset deletes this file.
+name: update
+on:
+  schedule:
+    - cron: "37 5 * * 2"   # weekly, Tuesday 05:37 UTC; the list changes a few times a week and asks for at most one download a day
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Fetch and build
+        run: |
+          if [ -f package-lock.json ]; then npm ci --silent; fi
+          node scripts/build.mjs
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+      - name: Commit and push, and flag the quoted numbers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- data/ datapackage.json)" ]; then echo "Data unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ datapackage.json README.md
+          if [ -d archive ] && ! git check-ignore -q archive; then git add archive/; fi
+          git commit -m "Update data"
+          git pull --rebase --autostash --quiet
+          git push
+          # The build writes every number on the page. It sets REVIEW only when the wording around a number stops being true, or a new heading may be a person's name.
+          if [ -z "${REVIEW:-}" ]; then exit 0; fi
+          title="Data refreshed: something needs a person"
+          open=$(gh issue list --state open --search "in:title \"$title\"" --json number -q '.[0].number // empty')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body "Still or newly open after the latest refresh: $REVIEW."
+          else
+            gh issue create --title "$title" --body "New data passed the data gate and is on main. What needs a person: $REVIEW. The words are in scripts/README.template.md and scripts/datapackage.template.json; edit them there, not in the built files. Have changed claims checked, then close this issue."
+          fi

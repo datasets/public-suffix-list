@@ -1,0 +1,122 @@
+{
+  "name": "public-suffix-list",
+  "title": "Public Suffix List of Domain Endings",
+  "description": "Companies and projects ran about {{PRIV}} of the {{ALL}} domain endings on Mozilla's Public Suffix List in {{MONTH}}, {{PRIV_X}} as many as in 2012. Every ending on the list, from .com and .co.uk to github.io, with its country where it has one, and the operator of company and project endings.",
+  "status": "monitored",
+  "keywords": ["public suffix list", "list of domain extensions", "effective top-level domains", "eTLD", "second-level domains", "domain endings by country", "cookie domains", "PSL"],
+  "licenses": [{ "name": "MPL-2.0", "title": "Mozilla Public License 2.0", "path": "https://mozilla.org/MPL/2.0/" }],
+  "sources": [{ "title": "Public Suffix List, Mozilla and volunteers", "path": "https://publicsuffix.org/list/" }],
+  "upkeep": {
+    "mode": "living", "refresh": "weekly", "workflow": ".github/workflows/update.yml", "maxLagDays": 60,
+    "gate": { "resources": {
+      "data/suffixes.csv": { "minRows": 8000, "key": ["suffix"] },
+      "data/suffixes-by-year.csv": { "minRows": 20, "key": ["year"], "dateField": "list_date", "maxKeyLoss": 0 },
+      "data/suffixes-by-country.csv": { "minRows": 200, "key": ["country"] },
+      "data/suffixes-by-operator.csv": { "minRows": 500, "key": ["operator"], "maxKeyLoss": 0.1 },
+      "data/top-countries.csv": { "minRows": 10, "key": ["country"], "maxKeyLoss": 1 },
+      "data/top-operators.csv": { "minRows": 10, "key": ["operator"], "maxKeyLoss": 1 }
+    } }
+  },
+  "resources": [
+    {
+      "name": "suffixes", "path": "data/suffixes.csv", "title": "Every domain ending", "mediatype": "text/csv", "encoding": "utf-8",
+      "description": "One row per entry on the list, in the list's own order.",
+      "schema": { "fields": [
+        { "name": "suffix", "type": "string", "description": "The entry as the list writes it, such as co.uk. '*.' at the start stands for any one name in that place; '!' marks an exception to such a rule", "constraints": { "required": true, "unique": true } },
+        { "name": "suffix_ascii", "type": "string", "description": "The same in the ASCII form computers use (Punycode), for endings in other alphabets", "constraints": { "required": true } },
+        { "name": "rule_type", "type": "string", "description": "normal, wildcard ('*.') or exception ('!')", "constraints": { "required": true, "enum": ["normal", "wildcard", "exception"] } },
+        { "name": "section", "type": "string", "description": "The part of the list it is in: icann (run by a domain registry) or private (run by a company, project or other group on a domain it owns)", "constraints": { "required": true, "enum": ["icann", "private"] } },
+        { "name": "top_level_domain", "type": "string", "description": "The last part, such as uk. The code na is Namibia, not a missing value", "constraints": { "required": true } },
+        { "name": "country", "type": "string", "description": "Country or territory the top-level domain belongs to; empty for general ones such as .com" },
+        { "name": "levels", "type": "integer", "description": "How many parts the ending has: 1 for com, 2 for co.uk. A '*' counts as one" },
+        { "name": "operator", "type": "string", "description": "Private section only: the heading the list puts the entry under, nearly always the company or project that runs it. Empty where the heading may be a person's name" }
+      ], "primaryKey": ["suffix"] }
+    },
+    {
+      "name": "suffixes-by-year", "path": "data/suffixes-by-year.csv", "title": "Number of endings, year by year", "mediatype": "text/csv", "encoding": "utf-8",
+      "description": "Entries on the last list of each year; for the current year, on the newest list.",
+      "schema": { "fields": [
+        { "name": "year", "type": "year", "description": "Year" },
+        { "name": "list_date", "type": "date", "description": "Date of the list that was counted" },
+        { "name": "registry_suffixes", "type": "integer", "description": "Entries run by domain registries (icann section). Empty before 2012, when the list was not yet split" },
+        { "name": "private_suffixes", "type": "integer", "description": "Entries run by companies, projects and other groups (private section). Empty before 2012" },
+        { "name": "all_suffixes", "type": "integer", "description": "All entries" }
+      ], "primaryKey": ["year"] }
+    },
+    {
+      "name": "suffixes-by-country", "path": "data/suffixes-by-country.csv", "title": "Registry-run endings by country", "mediatype": "text/csv", "encoding": "utf-8",
+      "schema": { "fields": [
+        { "name": "rank", "type": "integer", "description": "1 is the most; ties in alphabetical order" },
+        { "name": "country", "type": "string", "description": "Country or territory" },
+        { "name": "suffixes", "type": "integer", "description": "Entries in the icann section under that country's top-level domains" },
+        { "name": "top_level_domains", "type": "string", "description": "Its top-level domains, separated by |" }
+      ], "primaryKey": ["country"] }
+    },
+    {
+      "name": "suffixes-by-operator", "path": "data/suffixes-by-operator.csv", "title": "Private endings by operator", "mediatype": "text/csv", "encoding": "utf-8",
+      "schema": { "fields": [
+        { "name": "rank", "type": "integer", "description": "1 is the most; ties in alphabetical order" },
+        { "name": "operator", "type": "string", "description": "Company, project or other heading, as the list names it" },
+        { "name": "suffixes", "type": "integer", "description": "Entries in the private section" }
+      ], "primaryKey": ["operator"] }
+    },
+    {
+      "name": "top-countries", "path": "data/top-countries.csv", "title": "Ten countries with the most endings (chart)", "mediatype": "text/csv", "encoding": "utf-8",
+      "schema": { "fields": [
+        { "name": "country", "type": "string", "description": "Country" },
+        { "name": "suffixes", "type": "integer", "description": "Entries in the icann section" }
+      ], "primaryKey": ["country"] }
+    },
+    {
+      "name": "top-operators", "path": "data/top-operators.csv", "title": "Ten operators with the most endings (chart)", "mediatype": "text/csv", "encoding": "utf-8",
+      "schema": { "fields": [
+        { "name": "operator", "type": "string", "description": "Operator, without Inc. or Corporation" },
+        { "name": "suffixes", "type": "integer", "description": "Entries in the private section" }
+      ], "primaryKey": ["operator"] }
+    }
+  ],
+  "views": [
+    {
+      "name": "growth", "title": "The list has {{PRIV_X}} as many company and project endings as in 2012",
+      "description": "Endings run by companies and projects, such as github.io, went from about 370 in 2012 to {{PRIV}} in {{MONTH}}. Those run by domain registries, such as .com and .co.uk, were up about {{REG_PCT}}%, at {{REG}}, even after nearly 550 .museum names were dropped in 2023. Counted on the last list of each year and the newest one.",
+      "resourceName": "suffixes-by-year", "specType": "plot",
+      "spec": {
+        "height": 400, "filter": { "field": "private_suffixes", "notNull": true },
+        "x": { "label": null, "tickFormat": "d" }, "y": { "label": "Domain endings on the list", "tickFormat": ",d" },
+        "marks": [
+          { "type": "ruleY", "y": 0, "stroke": "#d1d5db", "tip": false },
+          { "type": "line", "x": "year", "y": "registry_suffixes", "stroke": "#8b929d" },
+          { "type": "line", "x": "year", "y": "private_suffixes", "stroke": "#111827" },
+          { "type": "text", "x": "x", "y": "y", "text": "t", "textAnchor": "end", "stroke": "#6b7280", "staticData": [{ "x": "{{#YEAR}}", "y": "{{#REG_Y}}", "t": "Domain registries: {{REG_EXACT}}" }] },
+          { "type": "text", "x": "x", "y": "y", "text": "t", "textAnchor": "end", "stroke": "#111827", "staticData": [{ "x": "{{#YEAR}}", "y": "{{#PRIV_Y}}", "t": "Companies and projects: {{PRIV_EXACT}}" }] }
+        ]
+      }
+    },
+    {
+      "name": "countries", "title": "{{C1}} has {{C1_SHARE}} of the registry-run endings on the list",
+      "description": "Japan has about {{C1_N}}, and {{JP_TOWNS}} of them are places within a prefecture, such as shibuya.tokyo.jp. Those take no new names and are due to leave the list once the last existing ones expire. Norway ({{C2_N}}) and Italy ({{C3_N}}) also list towns and regions. The ten countries with the most, {{MONTH}}.",
+      "resourceName": "top-countries", "specType": "plot",
+      "spec": {
+        "height": 320, "marginLeft": 110,
+        "x": { "label": "Registry-run endings", "tickFormat": ",d", "domain": [0, "{{#C_MAX}}"] }, "y": { "label": null, "grid": false },
+        "marks": [
+          { "type": "barX", "x": "suffixes", "y": "country", "fill": "#111827", "sort": "suffixes" },
+          { "type": "text", "x": "suffixes", "y": "country", "text": "suffixes", "dx": 6, "textAnchor": "start" }
+        ]
+      }
+    },
+    {
+      "name": "operators", "title": "Amazon alone has {{O1_SHARE}} of the company and project endings on the list",
+      "description": "Amazon has about {{O1_N}}, because it lists many of its cloud services once for each region. {{O2}} is second with {{O2_N}}. About {{OPERATORS}} operators are listed, and more than half of them have just one ending. The ten with the most, {{MONTH}}.",
+      "resourceName": "top-operators", "specType": "plot",
+      "spec": {
+        "height": 320, "marginLeft": 120,
+        "x": { "label": "Company and project endings", "tickFormat": ",d", "domain": [0, "{{#O_MAX}}"] }, "y": { "label": null, "grid": false },
+        "marks": [
+          { "type": "barX", "x": "suffixes", "y": "operator", "fill": "#111827", "sort": "suffixes" },
+          { "type": "text", "x": "suffixes", "y": "operator", "text": "suffixes", "dx": 6, "textAnchor": "start" }
+        ]
+      }
+    }
+  ]
+}
