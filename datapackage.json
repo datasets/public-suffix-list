@@ -313,7 +313,7 @@
   "views": [
     {
       "name": "growth",
-      "title": "The list has ten times as many company and project endings as in 2012",
+      "title": "The Public Suffix List has ten times as many company and project endings as in 2012",
       "description": "Endings run by companies and projects, such as github.io, went from about 370 in 2012 to 3,700 in December 2026. Those run by domain registries, such as .com and .co.uk, were up about 22%, at 7,000, even after nearly 550 .museum names were dropped in 2023. Counted on the last list of each year and the newest one.",
       "resourceName": "suffixes-by-year",
       "specType": "plot",
